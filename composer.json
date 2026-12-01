@@ -28,7 +28,7 @@
         "php-di/invoker": "^2.3",
         "php-di/php-di": "^7.0",
         "php-di/phpdoc-reader": "^2.2",
-        "slim/psr7": "^1.5",
+        "slim/psr7": "^1.8",
         "slim/slim": "^4.10",
         "vlucas/phpdotenv": "^5.6"
     },
